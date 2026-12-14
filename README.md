@@ -6,6 +6,8 @@
 
 **Software Development · Systems Engineering · Scientific Computing**
 
+[![Projects](https://img.shields.io/badge/Projects-333333?style=for-the-badge)](#-featured-projects) [![Open Source](https://img.shields.io/badge/Open%20Source-333333?style=for-the-badge&logo=github&logoColor=white)](#-open-source-contributions) [![Contact](https://img.shields.io/badge/Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#-contact)
+
 </div>
 
 일상에서 발견한 문제를 실제로 사용할 수 있는 소프트웨어와 하드웨어로 해결하는 개인 개발자입니다.
@@ -27,9 +29,9 @@
 - TTL 캐시, 요청 병합, 장애 발생 시 기존 데이터 활용
 - 운영 안정성 및 실기기 QA 진행 중
 
-`Python` `Svelte` `Raspberry Pi` `Cloudflare` `AGPL-3.0`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-2563EB?style=flat-square)
 
-[Live Demo](https://opencigan.mcv.kr/) · [API Documentation](https://github.com/Transient-Onlooker/opencigan/blob/main/docs/api-guide.md) · [Roadmap](https://github.com/Transient-Onlooker/opencigan/blob/main/docs/roadmap/README.md)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-238636?style=flat-square)](https://opencigan.mcv.kr/) · [![API Documentation](https://img.shields.io/badge/API%20Documentation-2563EB?style=flat-square)](https://github.com/Transient-Onlooker/opencigan/blob/main/docs/api-guide.md) · [![Roadmap](https://img.shields.io/badge/Roadmap-555555?style=flat-square)](https://github.com/Transient-Onlooker/opencigan/blob/main/docs/roadmap/README.md)
 
 ### 2. [YPT Web](https://github.com/Transient-Onlooker/ypt-web)
 
@@ -42,9 +44,9 @@
 - Cloudflare D1 기반 세션·상태 관리
 - WCAG 2.2 AA 대비 회귀 검사
 
-`React` `TypeScript` `Cloudflare Workers` `D1`
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![D1](https://img.shields.io/badge/D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-[Live Demo](https://ypt.mcv.kr/) · [Source Code](https://github.com/Transient-Onlooker/ypt-web)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-238636?style=flat-square)](https://ypt.mcv.kr/) · [![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Transient-Onlooker/ypt-web)
 
 ### 3. [NoteRelay](https://github.com/Transient-Onlooker/tg-note-agent-web)
 
@@ -57,7 +59,7 @@
 - Durable Object 및 WebSocket 기반 변경 알림
 - Optimistic UI, Undo 및 삭제 복원
 
-`TypeScript` `React` `Hono` `Cloudflare D1` `WebSocket`
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white) ![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![WebSocket](https://img.shields.io/badge/WebSocket-555555?style=flat-square)
 
 ### 4. [openflight4and](https://github.com/Transient-Onlooker/openflight4and)
 
@@ -69,7 +71,7 @@
 - 2D·2.5D·3D 지도 시각화
 - 단계별 집중 잠금 및 보상 시스템
 
-`Kotlin` `Jetpack Compose` `Firebase` `Google Maps`
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Google Maps](https://img.shields.io/badge/Google%20Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
 
 ---
 
@@ -79,11 +81,11 @@
 
 | Project | Contribution | Pull Request |
 |---|---|---|
-| [OpenCodex](https://github.com/lidge-jun/opencodex) | 지원 모델에 대한 Flex 서비스 티어 선택 기능 | [#7534](https://github.com/lidge-jun/opencodex/pull/7534) · Merged |
-| OpenCodex | Antigravity ACP 작업 위임 기능 | [#9522](https://github.com/lidge-jun/opencodex/pull/9522) · Open |
-| [Tokscale](https://github.com/junhoyeo/tokscale) | OpenCodex 요청의 실제 모델별 사용량 귀속 | [#1400](https://github.com/junhoyeo/tokscale/pull/1400) · Merged |
-| [HoDoKu Revisited](https://github.com/ntropey/hodoku_revisited) | 단축키 및 384px 감열 프린터 출력 기능 | [#68](https://github.com/ntropey/hodoku_revisited/pull/68) · [#80](https://github.com/ntropey/hodoku_revisited/pull/80) · [#82](https://github.com/ntropey/hodoku_revisited/pull/82) · Merged |
-| [pycomcigan](https://github.com/hegelty/pycomcigan) | 프로토콜 변경 대응 및 학교 검색·시간표 조회 복구 | [#12](https://github.com/hegelty/pycomcigan/pull/12) · [#16](https://github.com/hegelty/pycomcigan/pull/16) · Merged |
+| [OpenCodex](https://github.com/lidge-jun/opencodex) | 지원 모델에 대한 Flex 서비스 티어 선택 기능 | [#7534](https://github.com/lidge-jun/opencodex/pull/7534) · ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
+| OpenCodex | Antigravity ACP 작업 위임 기능 | [#9522](https://github.com/lidge-jun/opencodex/pull/9522) · ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) |
+| [Tokscale](https://github.com/junhoyeo/tokscale) | OpenCodex 요청의 실제 모델별 사용량 귀속 | [#1400](https://github.com/junhoyeo/tokscale/pull/1400) · ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
+| [HoDoKu Revisited](https://github.com/ntropey/hodoku_revisited) | 단축키 및 384px 감열 프린터 출력 기능 | [#68](https://github.com/ntropey/hodoku_revisited/pull/68) · [#80](https://github.com/ntropey/hodoku_revisited/pull/80) · [#82](https://github.com/ntropey/hodoku_revisited/pull/82) · ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
+| [pycomcigan](https://github.com/hegelty/pycomcigan) | 프로토콜 변경 대응 및 학교 검색·시간표 조회 복구 | [#12](https://github.com/hegelty/pycomcigan/pull/12) · [#16](https://github.com/hegelty/pycomcigan/pull/16) · ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
 
 ---
 
@@ -99,7 +101,7 @@ Apple Siri Remote 3세대(A2854)를 Windows 마우스 입력 장치로 사용하
 
 Linux/BlueZ를 이용한 입력 데이터 분석, Windows BLE/GATT 연결 및 HID 입력 처리를 탐구하고 있습니다. 실제 Windows 환경에서 마우스 입력 동작을 확인했으며 연결 안정성은 추가 검증이 필요한 단계입니다.
 
-`C#` `Rust` `Python` `BLE` `HID`
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![BLE](https://img.shields.io/badge/BLE-0082FC?style=flat-square&logo=bluetooth&logoColor=white) ![HID](https://img.shields.io/badge/HID-555555?style=flat-square)
 
 ### 6. [BlocksTL](https://github.com/Transient-Onlooker/BlocksTL)
 
@@ -109,9 +111,9 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 
 원본 Triangle Mesh를 유지하면서 WebAssembly 기반 Boolean 연산과 단면 검증을 수행합니다. 모든 연산은 사용자 기기에서 처리되며 STL 파일을 서버에 업로드하지 않습니다.
 
-`TypeScript` `Three.js` `WebAssembly` `Web Worker`
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-333333?style=flat-square&logo=threedotjs&logoColor=white) ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white) ![Web Worker](https://img.shields.io/badge/Web%20Worker-555555?style=flat-square)
 
-[Live Demo](https://transient-onlooker.github.io/BlocksTL/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-238636?style=flat-square)](https://transient-onlooker.github.io/BlocksTL/)
 
 ### 7. SIR Model Series
 
@@ -125,9 +127,9 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 | [SIR Differential Equations](https://github.com/Transient-Onlooker/sir-model-differential-equations) | SciPy 기반 연립미분방정식 |
 | [SIR Web](https://github.com/Transient-Onlooker/sir-model-diff-web) | TypeScript 및 Runge-Kutta 4차 적분 |
 
-`Python` `NumPy` `SciPy` `TypeScript`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-[Live Demo](https://sir-model.mcv.kr/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-238636?style=flat-square)](https://sir-model.mcv.kr/)
 
 ---
 
@@ -223,3 +225,7 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 ## 📬 Contact
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:junuh145858@gmail.com)
+
+---
+
+> **0.1%의 창의적 인간이 미래를 발명하고, 0.9%의 통찰력 있는 인간이 그것을 사업화하며, 99%의 잉여인간은 역사의 변화를 모른 채 따라갈 뿐이다. (제레미 리프킨)**
