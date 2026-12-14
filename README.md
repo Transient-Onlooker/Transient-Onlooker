@@ -1,4 +1,4 @@
-# <img src="assets/portfolio-icons/profile.svg" width="28" height="28" alt="" /> Transient-Onlooker
+# Transient-Onlooker
 
 <div align="center">
 
@@ -6,7 +6,7 @@
 
 **Software Development · Systems Engineering · Scientific Computing**
 
-[![Projects](https://img.shields.io/badge/Projects-333333?style=for-the-badge&logo=github&logoColor=white)](#portfolio-projects) [![Open Source](https://img.shields.io/badge/Open%20Source-333333?style=for-the-badge&logo=github&logoColor=white)](#portfolio-contribute) [![Contact](https://img.shields.io/badge/Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#portfolio-mail)
+[![Projects](https://img.shields.io/badge/Projects-333333?style=for-the-badge&logo=github&logoColor=white)](#featured-projects) [![Open Source](https://img.shields.io/badge/Open%20Source-333333?style=for-the-badge&logo=github&logoColor=white)](#open-source-contributions) [![Contact](https://img.shields.io/badge/Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#contact)
 
 </div>
 
@@ -16,11 +16,9 @@
 
 ---
 
-<a id="portfolio-projects"></a>
+## Featured Projects
 
-## <img src="assets/portfolio-icons/projects.svg" width="22" height="22" alt="" /> Featured Projects
-
-### 1. <img src="assets/portfolio-icons/calendar.svg" width="20" height="20" alt="" /> [OpenCigan](https://github.com/Transient-Onlooker/opencigan)
+### 1. [OpenCigan](https://github.com/Transient-Onlooker/opencigan)
 
 **학교 시간표와 급식을 한곳에서 확인하는 오픈소스 웹 서비스**
 
@@ -35,7 +33,7 @@
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-238636?style=flat-square)](https://opencigan.mcv.kr/) · [![API Documentation](https://img.shields.io/badge/API%20Documentation-2563EB?style=flat-square&logo=openapiinitiative&logoColor=white)](https://github.com/Transient-Onlooker/opencigan/blob/main/docs/api-guide.md) · [![Roadmap](https://img.shields.io/badge/Roadmap-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Transient-Onlooker/opencigan/blob/main/docs/roadmap/README.md)
 
-### 2. <img src="assets/portfolio-icons/timer.svg" width="20" height="20" alt="" /> [YPT Web](https://github.com/Transient-Onlooker/ypt-web)
+### 2. [YPT Web](https://github.com/Transient-Onlooker/ypt-web)
 
 **PC와 모바일에서 사용할 수 있는 비공식 열품타 웹 클라이언트**
 
@@ -50,7 +48,7 @@
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-238636?style=flat-square)](https://ypt.mcv.kr/) · [![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Transient-Onlooker/ypt-web)
 
-### 3. <img src="assets/portfolio-icons/notes.svg" width="20" height="20" alt="" /> [NoteRelay](https://github.com/Transient-Onlooker/tg-note-agent-web)
+### 3. [NoteRelay](https://github.com/Transient-Onlooker/tg-note-agent-web)
 
 **Telegram과 Web을 연결하는 개인 기록 및 작업 관리 시스템**
 
@@ -63,7 +61,7 @@
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white) ![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![WebSocket](https://img.shields.io/badge/WebSocket-555555?style=flat-square)
 
-### 4. <img src="assets/portfolio-icons/plane.svg" width="20" height="20" alt="" /> [openflight4and](https://github.com/Transient-Onlooker/openflight4and)
+### 4. [openflight4and](https://github.com/Transient-Onlooker/openflight4and)
 
 **가상 비행 경험을 활용한 Android 집중 애플리케이션**
 
@@ -77,9 +75,7 @@
 
 ---
 
-<a id="portfolio-contribute"></a>
-
-## <img src="assets/portfolio-icons/contribute.svg" width="22" height="22" alt="" /> Open Source Contributions
+## Open Source Contributions
 
 외부 오픈소스 프로젝트의 기능 개선과 오류 수정에 참여하고 있습니다.
 
@@ -93,11 +89,11 @@
 
 ---
 
-## <img src="assets/portfolio-icons/engineering.svg" width="22" height="22" alt="" /> Engineering & Research
+## Engineering & Research
 
 소프트웨어뿐 아니라 물리적 시스템과 수학적 모델을 다루는 프로젝트도 진행합니다.
 
-### 5. <img src="assets/portfolio-icons/remote.svg" width="20" height="20" alt="" /> [AppleRemoteWin](https://github.com/Transient-Onlooker/AppleRemoteWin)
+### 5. [AppleRemoteWin](https://github.com/Transient-Onlooker/AppleRemoteWin)
 
 **Bluetooth LE / HID Reverse Engineering**
 
@@ -107,7 +103,7 @@ Linux/BlueZ를 이용한 입력 데이터 분석, Windows BLE/GATT 연결 및 HI
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![BLE](https://img.shields.io/badge/BLE-0082FC?style=flat-square&logo=bluetooth&logoColor=white) ![HID](https://img.shields.io/badge/HID-555555?style=flat-square)
 
-### 6. <img src="assets/portfolio-icons/cube.svg" width="20" height="20" alt="" /> [BlocksTL](https://github.com/Transient-Onlooker/BlocksTL)
+### 6. [BlocksTL](https://github.com/Transient-Onlooker/BlocksTL)
 
 **Computational Geometry / 3D Printing**
 
@@ -119,7 +115,7 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-238636?style=flat-square)](https://transient-onlooker.github.io/BlocksTL/)
 
-### 7. <img src="assets/portfolio-icons/chart.svg" width="20" height="20" alt="" /> SIR Model Series
+### 7. SIR Model Series
 
 **Mathematical Modeling / Numerical Simulation**
 
@@ -137,40 +133,40 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 
 ---
 
-## <img src="assets/portfolio-icons/tools.svg" width="22" height="22" alt="" /> Languages & Technologies
+## Languages & Technologies
 
 | Category | Technologies |
 |---|---|
-| <img src="assets/portfolio-icons/code.svg" width="16" height="16" alt="" /> Primary Language | Python |
-| <img src="assets/portfolio-icons/monitor.svg" width="16" height="16" alt="" /> Other Languages | TypeScript, Kotlin, C#, Rust, <img src="https://cdn.simpleicons.org/openjdk/808080" width="16" height="16" alt="Java" /> Java, <img src="https://cdn.simpleicons.org/go/808080" width="16" height="16" alt="Go" /> Go |
-| <img src="assets/portfolio-icons/web.svg" width="16" height="16" alt="" /> Web & App | React, Svelte, <img src="https://cdn.simpleicons.org/vite/808080" width="16" height="16" alt="Vite" /> Vite, Jetpack Compose |
-| <img src="assets/portfolio-icons/cloud.svg" width="16" height="16" alt="" /> Backend & Infrastructure | Cloudflare, Firebase, Hono, Raspberry Pi, <img src="https://cdn.simpleicons.org/linux/808080" width="16" height="16" alt="Linux" /> Linux |
-| <img src="assets/portfolio-icons/math.svg" width="16" height="16" alt="" /> Scientific Computing | NumPy, SciPy, Matplotlib |
-| <img src="assets/portfolio-icons/engineering.svg" width="16" height="16" alt="" /> Engineering | <img src="https://cdn.simpleicons.org/autodesk/808080" width="16" height="16" alt="Fusion 360" /> Fusion 360, BLE, HID, 3D Printing |
-| <img src="assets/portfolio-icons/tools.svg" width="16" height="16" alt="" /> Development Tools | <img src="https://cdn.simpleicons.org/git/808080" width="16" height="16" alt="Git" /> Git, <img src="https://cdn.simpleicons.org/githubactions/808080" width="16" height="16" alt="GitHub Actions" /> GitHub Actions, Codex CLI, Antigravity, OpenCodex |
+| Primary Language | Python |
+| Other Languages | TypeScript, Kotlin, C#, Rust, Java, Go |
+| Web & App | React, Svelte, Vite, Jetpack Compose |
+| Backend & Infrastructure | Cloudflare, Firebase, Hono, Raspberry Pi, Linux |
+| Scientific Computing | NumPy, SciPy, Matplotlib |
+| Engineering | Fusion 360, BLE, HID, 3D Printing |
+| Development Tools | Git, GitHub Actions, Codex CLI, Antigravity, OpenCodex |
 
 ---
 
 <details>
-<summary><b><img src="assets/portfolio-icons/folder.svg" width="16" height="16" alt="" /> Other Projects</b></summary>
+<summary><b>Other Projects</b></summary>
 
 | Project | Description |
 |---|---|
-| <img src="assets/portfolio-icons/music.svg" width="16" height="16" alt="" /> [MinimalMP3](https://github.com/Transient-Onlooker/MinimalMP3) | LG V30을 음악 플레이어로 활용하기 위한 Android 런처 |
-| <img src="assets/portfolio-icons/book.svg" width="16" height="16" alt="" /> [se3cdocs](https://github.com/SE3C/se3cdocs) | 항공우주 동아리 문서 포털 |
-| <img src="assets/portfolio-icons/monitor.svg" width="16" height="16" alt="" /> [temp-nvidiasetup](https://github.com/Transient-Onlooker/temp-nvidiasetup) | NVIDIA GPU 환경 설치 및 검증 자동화 |
-| <img src="assets/portfolio-icons/steps.svg" width="16" height="16" alt="" /> [step-only-android](https://github.com/Transient-Onlooker/step-only-android) | 오프라인 만보기 애플리케이션 |
-| <img src="assets/portfolio-icons/robot.svg" width="16" height="16" alt="" /> [tg-note-agent](https://github.com/Transient-Onlooker/tg-note-agent) | NoteRelay의 초기 Telegram 에이전트 프로토타입 |
-| <img src="assets/portfolio-icons/plug.svg" width="16" height="16" alt="" /> [ESP32 Ceiling Fan](projects/ceiling-fan/README.md) | IR/RF 기반 실링팬 제어 실험 |
+| [MinimalMP3](https://github.com/Transient-Onlooker/MinimalMP3) | LG V30을 음악 플레이어로 활용하기 위한 Android 런처 |
+| [se3cdocs](https://github.com/SE3C/se3cdocs) | 항공우주 동아리 문서 포털 |
+| [temp-nvidiasetup](https://github.com/Transient-Onlooker/temp-nvidiasetup) | NVIDIA GPU 환경 설치 및 검증 자동화 |
+| [step-only-android](https://github.com/Transient-Onlooker/step-only-android) | 오프라인 만보기 애플리케이션 |
+| [tg-note-agent](https://github.com/Transient-Onlooker/tg-note-agent) | NoteRelay의 초기 Telegram 에이전트 프로토타입 |
+| [ESP32 Ceiling Fan](projects/ceiling-fan/README.md) | IR/RF 기반 실링팬 제어 실험 |
 
 </details>
 
 <details>
-<summary><b><img src="assets/portfolio-icons/flask.svg" width="16" height="16" alt="" /> Archived & Experimental Projects</b></summary>
+<summary><b>Archived & Experimental Projects</b></summary>
 
 과거의 프로젝트와 실험 기록을 보존하고 있습니다.
 
-**<img src="assets/portfolio-icons/math.svg" width="16" height="16" alt="" /> Scientific Computing**
+**Scientific Computing**
 
 - [SIR Classic](https://github.com/Transient-Onlooker/sir-model-classic)
 - [SIR Differential Equations](https://github.com/Transient-Onlooker/sir-model-differential-equations)
@@ -178,7 +174,7 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 - [Rocket 3D](https://github.com/Transient-Onlooker/rocket-3d-4all)
 - [OpenJacks](https://github.com/Transient-Onlooker/openjacks)
 
-**<img src="assets/portfolio-icons/bolt.svg" width="16" height="16" alt="" /> Automation & Productivity**
+**Automation & Productivity**
 
 - [AutoOMR](https://github.com/Transient-Onlooker/autoomr)
 - [NewOMR](https://github.com/Transient-Onlooker/newomr)
@@ -188,7 +184,7 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 - [Inventory Management](https://github.com/Transient-Onlooker/inventory-management-spreadsheet)
 - [Golf Schedule Generator](https://github.com/Transient-Onlooker/golf-schedule-generator)
 
-**<img src="assets/portfolio-icons/robot.svg" width="16" height="16" alt="" /> AI & Language Tools**
+**AI & Language Tools**
 
 - [ChatGPT Vocabulary Generator — Go](https://github.com/Transient-Onlooker/chatgpt-vocab-generator)
 - [ChatGPT Vocabulary Generator — Wails](https://github.com/Transient-Onlooker/chatgpt-vocab-generator-wails)
@@ -196,7 +192,7 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 - [Gemini Vocabulary Generator](https://github.com/Transient-Onlooker/gemini-vocab-generator)
 - [WorldWords](https://github.com/Transient-Onlooker/WorldWords)
 
-**<img src="assets/portfolio-icons/search.svg" width="16" height="16" alt="" /> Other Experiments**
+**Other Experiments**
 
 - [Seoul 3D Metro Map](https://github.com/Transient-Onlooker/seoul3dmetromap)
 - [Siri Remote for Windows](https://github.com/Transient-Onlooker/siri-remote-for-windows)
@@ -210,7 +206,7 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 </details>
 
 <details>
-<summary><b><img src="assets/portfolio-icons/chart.svg" width="16" height="16" alt="" /> GitHub Activity & Stats</b></summary>
+<summary><b>GitHub Activity & Stats</b></summary>
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Transient-Onlooker&theme=tokyo-night&hide_border=true&area=true)
 
@@ -222,13 +218,11 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 
 ---
 
-## <img src="assets/portfolio-icons/idea.svg" width="22" height="22" alt="" /> Interests
+## Interests
 
 항공우주공학 · 제어공학 · 시스템 설계 · AI Agents · Open Source · 하드웨어 역공학 · 수치 시뮬레이션
 
-<a id="portfolio-mail"></a>
-
-## <img src="assets/portfolio-icons/mail.svg" width="22" height="22" alt="" /> Contact
+## Contact
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:junuh145858@gmail.com)
 
