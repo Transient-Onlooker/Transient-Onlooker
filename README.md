@@ -6,7 +6,7 @@
 
 **Software Development · Systems Engineering · Scientific Computing**
 
-[![Projects](https://img.shields.io/badge/Projects-333333?style=for-the-badge)](#-featured-projects) [![Open Source](https://img.shields.io/badge/Open%20Source-333333?style=for-the-badge&logo=github&logoColor=white)](#-open-source-contributions) [![Contact](https://img.shields.io/badge/Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#-contact)
+[![Projects](https://img.shields.io/badge/Projects-333333?style=for-the-badge&logo=github&logoColor=white)](#-featured-projects) [![Open Source](https://img.shields.io/badge/Open%20Source-333333?style=for-the-badge&logo=github&logoColor=white)](#-open-source-contributions) [![Contact](https://img.shields.io/badge/Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#-contact)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 ## 🚀 Featured Projects
 
-### 1. [OpenCigan](https://github.com/Transient-Onlooker/opencigan)
+### 1. 📅 [OpenCigan](https://github.com/Transient-Onlooker/opencigan)
 
 **학교 시간표와 급식을 한곳에서 확인하는 오픈소스 웹 서비스**
 
@@ -31,9 +31,9 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-2563EB?style=flat-square)
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-238636?style=flat-square)](https://opencigan.mcv.kr/) · [![API Documentation](https://img.shields.io/badge/API%20Documentation-2563EB?style=flat-square)](https://github.com/Transient-Onlooker/opencigan/blob/main/docs/api-guide.md) · [![Roadmap](https://img.shields.io/badge/Roadmap-555555?style=flat-square)](https://github.com/Transient-Onlooker/opencigan/blob/main/docs/roadmap/README.md)
+[![Live Demo](https://img.shields.io/badge/%F0%9F%8C%90%20Live%20Demo-238636?style=flat-square)](https://opencigan.mcv.kr/) · [![API Documentation](https://img.shields.io/badge/API%20Documentation-2563EB?style=flat-square&logo=openapiinitiative&logoColor=white)](https://github.com/Transient-Onlooker/opencigan/blob/main/docs/api-guide.md) · [![Roadmap](https://img.shields.io/badge/Roadmap-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Transient-Onlooker/opencigan/blob/main/docs/roadmap/README.md)
 
-### 2. [YPT Web](https://github.com/Transient-Onlooker/ypt-web)
+### 2. ⏱️ [YPT Web](https://github.com/Transient-Onlooker/ypt-web)
 
 **PC와 모바일에서 사용할 수 있는 비공식 열품타 웹 클라이언트**
 
@@ -46,9 +46,9 @@
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![D1](https://img.shields.io/badge/D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-238636?style=flat-square)](https://ypt.mcv.kr/) · [![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Transient-Onlooker/ypt-web)
+[![Live Demo](https://img.shields.io/badge/%F0%9F%8C%90%20Live%20Demo-238636?style=flat-square)](https://ypt.mcv.kr/) · [![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Transient-Onlooker/ypt-web)
 
-### 3. [NoteRelay](https://github.com/Transient-Onlooker/tg-note-agent-web)
+### 3. 🗂️ [NoteRelay](https://github.com/Transient-Onlooker/tg-note-agent-web)
 
 **Telegram과 Web을 연결하는 개인 기록 및 작업 관리 시스템**
 
@@ -61,7 +61,7 @@
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white) ![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![WebSocket](https://img.shields.io/badge/WebSocket-555555?style=flat-square)
 
-### 4. [openflight4and](https://github.com/Transient-Onlooker/openflight4and)
+### 4. ✈️ [openflight4and](https://github.com/Transient-Onlooker/openflight4and)
 
 **가상 비행 경험을 활용한 Android 집중 애플리케이션**
 
@@ -81,11 +81,11 @@
 
 | Project | Contribution | Pull Request |
 |---|---|---|
-| [OpenCodex](https://github.com/lidge-jun/opencodex) | 지원 모델에 대한 Flex 서비스 티어 선택 기능 | [#7534](https://github.com/lidge-jun/opencodex/pull/7534) · ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
-| OpenCodex | Antigravity ACP 작업 위임 기능 | [#9522](https://github.com/lidge-jun/opencodex/pull/9522) · ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) |
-| [Tokscale](https://github.com/junhoyeo/tokscale) | OpenCodex 요청의 실제 모델별 사용량 귀속 | [#1400](https://github.com/junhoyeo/tokscale/pull/1400) · ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
-| [HoDoKu Revisited](https://github.com/ntropey/hodoku_revisited) | 단축키 및 384px 감열 프린터 출력 기능 | [#68](https://github.com/ntropey/hodoku_revisited/pull/68) · [#80](https://github.com/ntropey/hodoku_revisited/pull/80) · [#82](https://github.com/ntropey/hodoku_revisited/pull/82) · ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
-| [pycomcigan](https://github.com/hegelty/pycomcigan) | 프로토콜 변경 대응 및 학교 검색·시간표 조회 복구 | [#12](https://github.com/hegelty/pycomcigan/pull/12) · [#16](https://github.com/hegelty/pycomcigan/pull/16) · ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square) |
+| [OpenCodex](https://github.com/lidge-jun/opencodex) | 지원 모델에 대한 Flex 서비스 티어 선택 기능 | [#7534](https://github.com/lidge-jun/opencodex/pull/7534) · ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square&logo=git&logoColor=white) |
+| OpenCodex | Antigravity ACP 작업 위임 기능 | [#9522](https://github.com/lidge-jun/opencodex/pull/9522) · ![Open](https://img.shields.io/badge/Open-238636?style=flat-square&logo=github&logoColor=white) |
+| [Tokscale](https://github.com/junhoyeo/tokscale) | OpenCodex 요청의 실제 모델별 사용량 귀속 | [#1400](https://github.com/junhoyeo/tokscale/pull/1400) · ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square&logo=git&logoColor=white) |
+| [HoDoKu Revisited](https://github.com/ntropey/hodoku_revisited) | 단축키 및 384px 감열 프린터 출력 기능 | [#68](https://github.com/ntropey/hodoku_revisited/pull/68) · [#80](https://github.com/ntropey/hodoku_revisited/pull/80) · [#82](https://github.com/ntropey/hodoku_revisited/pull/82) · ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square&logo=git&logoColor=white) |
+| [pycomcigan](https://github.com/hegelty/pycomcigan) | 프로토콜 변경 대응 및 학교 검색·시간표 조회 복구 | [#12](https://github.com/hegelty/pycomcigan/pull/12) · [#16](https://github.com/hegelty/pycomcigan/pull/16) · ![Merged](https://img.shields.io/badge/Merged-8250DF?style=flat-square&logo=git&logoColor=white) |
 
 ---
 
@@ -93,7 +93,7 @@
 
 소프트웨어뿐 아니라 물리적 시스템과 수학적 모델을 다루는 프로젝트도 진행합니다.
 
-### 5. [AppleRemoteWin](https://github.com/Transient-Onlooker/AppleRemoteWin)
+### 5. 🎮 [AppleRemoteWin](https://github.com/Transient-Onlooker/AppleRemoteWin)
 
 **Bluetooth LE / HID Reverse Engineering**
 
@@ -103,7 +103,7 @@ Linux/BlueZ를 이용한 입력 데이터 분석, Windows BLE/GATT 연결 및 HI
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![BLE](https://img.shields.io/badge/BLE-0082FC?style=flat-square&logo=bluetooth&logoColor=white) ![HID](https://img.shields.io/badge/HID-555555?style=flat-square)
 
-### 6. [BlocksTL](https://github.com/Transient-Onlooker/BlocksTL)
+### 6. 🧩 [BlocksTL](https://github.com/Transient-Onlooker/BlocksTL)
 
 **Computational Geometry / 3D Printing**
 
@@ -113,9 +113,9 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-333333?style=flat-square&logo=threedotjs&logoColor=white) ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white) ![Web Worker](https://img.shields.io/badge/Web%20Worker-555555?style=flat-square)
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-238636?style=flat-square)](https://transient-onlooker.github.io/BlocksTL/)
+[![Live Demo](https://img.shields.io/badge/%F0%9F%8C%90%20Live%20Demo-238636?style=flat-square)](https://transient-onlooker.github.io/BlocksTL/)
 
-### 7. SIR Model Series
+### 7. 📈 SIR Model Series
 
 **Mathematical Modeling / Numerical Simulation**
 
@@ -129,7 +129,7 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-238636?style=flat-square)](https://sir-model.mcv.kr/)
+[![Live Demo](https://img.shields.io/badge/%F0%9F%8C%90%20Live%20Demo-238636?style=flat-square)](https://sir-model.mcv.kr/)
 
 ---
 
@@ -137,13 +137,13 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 
 | Category | Technologies |
 |---|---|
-| Primary Language | Python |
-| Other Languages | TypeScript, Kotlin, C#, Rust, Java, Go |
-| Web & App | React, Svelte, Vite, Jetpack Compose |
-| Backend & Infrastructure | Cloudflare, Firebase, Hono, Raspberry Pi, Linux |
-| Scientific Computing | NumPy, SciPy, Matplotlib |
-| Engineering | Fusion 360, BLE, HID, 3D Printing |
-| Development Tools | Git, GitHub Actions, Codex CLI, Antigravity, OpenCodex |
+| 🐍 Primary Language | Python |
+| 💻 Other Languages | TypeScript, Kotlin, C#, Rust, <img src="https://cdn.simpleicons.org/openjdk/808080" width="16" height="16" alt="Java" /> Java, <img src="https://cdn.simpleicons.org/go/808080" width="16" height="16" alt="Go" /> Go |
+| 🌐 Web & App | React, Svelte, <img src="https://cdn.simpleicons.org/vite/808080" width="16" height="16" alt="Vite" /> Vite, Jetpack Compose |
+| ☁️ Backend & Infrastructure | Cloudflare, Firebase, Hono, Raspberry Pi, <img src="https://cdn.simpleicons.org/linux/808080" width="16" height="16" alt="Linux" /> Linux |
+| 📐 Scientific Computing | NumPy, SciPy, Matplotlib |
+| ⚙️ Engineering | <img src="https://cdn.simpleicons.org/autodesk/808080" width="16" height="16" alt="Fusion 360" /> Fusion 360, BLE, HID, 3D Printing |
+| 🛠️ Development Tools | <img src="https://cdn.simpleicons.org/git/808080" width="16" height="16" alt="Git" /> Git, <img src="https://cdn.simpleicons.org/githubactions/808080" width="16" height="16" alt="GitHub Actions" /> GitHub Actions, Codex CLI, Antigravity, OpenCodex |
 
 ---
 
@@ -152,12 +152,12 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 
 | Project | Description |
 |---|---|
-| [MinimalMP3](https://github.com/Transient-Onlooker/MinimalMP3) | LG V30을 음악 플레이어로 활용하기 위한 Android 런처 |
-| [se3cdocs](https://github.com/SE3C/se3cdocs) | 항공우주 동아리 문서 포털 |
-| [temp-nvidiasetup](https://github.com/Transient-Onlooker/temp-nvidiasetup) | NVIDIA GPU 환경 설치 및 검증 자동화 |
-| [step-only-android](https://github.com/Transient-Onlooker/step-only-android) | 오프라인 만보기 애플리케이션 |
-| [tg-note-agent](https://github.com/Transient-Onlooker/tg-note-agent) | NoteRelay의 초기 Telegram 에이전트 프로토타입 |
-| [ESP32 Ceiling Fan](projects/ceiling-fan/README.md) | IR/RF 기반 실링팬 제어 실험 |
+| 🎵 [MinimalMP3](https://github.com/Transient-Onlooker/MinimalMP3) | LG V30을 음악 플레이어로 활용하기 위한 Android 런처 |
+| 📚 [se3cdocs](https://github.com/SE3C/se3cdocs) | 항공우주 동아리 문서 포털 |
+| 🖥️ [temp-nvidiasetup](https://github.com/Transient-Onlooker/temp-nvidiasetup) | NVIDIA GPU 환경 설치 및 검증 자동화 |
+| 👟 [step-only-android](https://github.com/Transient-Onlooker/step-only-android) | 오프라인 만보기 애플리케이션 |
+| 🤖 [tg-note-agent](https://github.com/Transient-Onlooker/tg-note-agent) | NoteRelay의 초기 Telegram 에이전트 프로토타입 |
+| 🔌 [ESP32 Ceiling Fan](projects/ceiling-fan/README.md) | IR/RF 기반 실링팬 제어 실험 |
 
 </details>
 
@@ -166,7 +166,7 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 
 과거의 프로젝트와 실험 기록을 보존하고 있습니다.
 
-**Scientific Computing**
+**📐 Scientific Computing**
 
 - [SIR Classic](https://github.com/Transient-Onlooker/sir-model-classic)
 - [SIR Differential Equations](https://github.com/Transient-Onlooker/sir-model-differential-equations)
@@ -174,7 +174,7 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 - [Rocket 3D](https://github.com/Transient-Onlooker/rocket-3d-4all)
 - [OpenJacks](https://github.com/Transient-Onlooker/openjacks)
 
-**Automation & Productivity**
+**⚡ Automation & Productivity**
 
 - [AutoOMR](https://github.com/Transient-Onlooker/autoomr)
 - [NewOMR](https://github.com/Transient-Onlooker/newomr)
@@ -184,7 +184,7 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 - [Inventory Management](https://github.com/Transient-Onlooker/inventory-management-spreadsheet)
 - [Golf Schedule Generator](https://github.com/Transient-Onlooker/golf-schedule-generator)
 
-**AI & Language Tools**
+**🤖 AI & Language Tools**
 
 - [ChatGPT Vocabulary Generator — Go](https://github.com/Transient-Onlooker/chatgpt-vocab-generator)
 - [ChatGPT Vocabulary Generator — Wails](https://github.com/Transient-Onlooker/chatgpt-vocab-generator-wails)
@@ -192,7 +192,7 @@ STL 모델을 조립식 블록으로 분할하고 결합 핀과 소켓을 생성
 - [Gemini Vocabulary Generator](https://github.com/Transient-Onlooker/gemini-vocab-generator)
 - [WorldWords](https://github.com/Transient-Onlooker/WorldWords)
 
-**Other Experiments**
+**🔬 Other Experiments**
 
 - [Seoul 3D Metro Map](https://github.com/Transient-Onlooker/seoul3dmetromap)
 - [Siri Remote for Windows](https://github.com/Transient-Onlooker/siri-remote-for-windows)
